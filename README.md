@@ -96,14 +96,6 @@ Run it through your EDR, Intune or a GPO startup script with `-OutDir` pointing 
 
 `diagnosticoweb.com` appears only in the add-on ID `empresas@diagnosticoweb.com` and is not in Socket's domain list, so it is a review item, not a block. Add newer indicators with `-IocFile`.
 
-## Testing
-
-```powershell
-pwsh ./tests/run-tests.ps1
-```
-
-31 offline tests use harmless fixtures (JSON, text and small zip files; no malware and no real add-on code). They were run on PowerShell 7.4 on Linux with Windows, Linux and macOS folder layouts. The Windows registry checks and Windows PowerShell 5.1 are covered by the GitHub Actions workflow, which has **not yet been run**. Run the script on one Windows PC first.
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
